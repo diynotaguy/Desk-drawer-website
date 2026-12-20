@@ -69,9 +69,15 @@ body {
     width: 80px;
     height: 80px;
     background-image: url("Maoam-sweet.png");
-    background-size: 25px;
+    /* background-size: 25px; */
     background-repeat: no-repeat;
     background-position: center;
+
+    transition: background-size 0.2s;
+}
+
+.object.big {
+    background-size: 80px;
 }
 
 #website {
