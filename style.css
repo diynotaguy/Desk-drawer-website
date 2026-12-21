@@ -48,20 +48,30 @@ body {
     z-index: 10;
 }
 
-.magnifying-glass::after {
-    content: "";
+.handle {
     position: absolute;
     top: 80px;
-    left: 55px;
+    left: 30px;
     width: 20px;
-    height: 70px;
+    height: 80px;
     background: rgb(77, 39, 4);
 
     clip-path: polygon(25% 0%, 0% 100%, 100% 100%, 75% 0%);
-    border-radius: 10px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    rotate: 25deg;
+    transform-origin: 10px -40px;
+    z-index: 9;
 
-    transform: rotate(-30deg);
-    transform-origin: top center;
+    transition: rotate 0.5s;
+}
+
+.handle.mid {
+    rotate: 0deg;
+}
+
+.handle.left {
+    rotate: -25deg;
 }
 
 .object {
@@ -74,10 +84,6 @@ body {
     background-position: center;
 
     transition: background-size 0.2s;
-}
-
-.object.big {
-    background-size: 80px;
 }
 
 #website {
